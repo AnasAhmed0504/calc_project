@@ -14,7 +14,7 @@ while choice != 3:
 
     elif choice == 2:
         num1, operation, num2 = input('Enter an expression equation: ')
-        num1, num2 = int(num1), int(num2)
+        num1, num2 = float(num1), float(num2)
 
 
         if operation == '+':
